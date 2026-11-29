@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T08:42:44.650529+00:00",
+  "updatedAt": "2026-11-29T17:46:51.413727+00:00",
   "topics": [
     {
       "id": "trend-1",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "ボクシング",
-      "opening": "今『ボクシング』が検索で伸びてるみたい。これ知ってる？",
+      "title": "pakistan a vs sri lanka a",
+      "opening": "今『pakistan a vs sri lanka a』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -20,7 +20,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『ボクシング』知ってる？",
+      "videoTitle": "今話題の『pakistan a vs sri lanka a』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -45,7 +45,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "ボクシング",
+      "trendOrigin": "pakistan a vs sri lanka a",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -60,8 +60,8 @@
       "id": "trend-2",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "いろは の 恋 は 時 を かける",
-      "opening": "今『いろは の 恋 は 時 を かける』が検索で伸びてるみたい。これ知ってる？",
+      "title": "乃木坂46",
+      "opening": "今『乃木坂46』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -75,7 +75,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『いろは の 恋 は 時 を かける』知ってる？",
+      "videoTitle": "今話題の『乃木坂46』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -100,7 +100,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "いろは の 恋 は 時 を かける",
+      "trendOrigin": "乃木坂46",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -115,8 +115,8 @@
       "id": "trend-3",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "カウコン",
-      "opening": "今『カウコン』が検索で伸びてるみたい。これ知ってる？",
+      "title": "ラミン・ヤマル",
+      "opening": "今『ラミン・ヤマル』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -130,7 +130,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『カウコン』知ってる？",
+      "videoTitle": "今話題の『ラミン・ヤマル』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -155,7 +155,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "カウコン",
+      "trendOrigin": "ラミン・ヤマル",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -170,8 +170,8 @@
       "id": "trend-4",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "野茂英雄",
-      "opening": "今『野茂英雄』が検索で伸びてるみたい。これ知ってる？",
+      "title": "床田寛樹",
+      "opening": "今『床田寛樹』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -185,7 +185,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『野茂英雄』知ってる？",
+      "videoTitle": "今話題の『床田寛樹』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -210,7 +210,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "野茂英雄",
+      "trendOrigin": "床田寛樹",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -225,8 +225,8 @@
       "id": "trend-5",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "いわきfc 対 北海道コンサドーレ札幌 順位",
-      "opening": "今『いわきfc 対 北海道コンサドーレ札幌 順位』が検索で伸びてるみたい。これ知ってる？",
+      "title": "今井春花",
+      "opening": "今『今井春花』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -240,7 +240,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『いわきfc 対 北海道コンサドーレ札幌 順位』知ってる？",
+      "videoTitle": "今話題の『今井春花』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -265,7 +265,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "いわきfc 対 北海道コンサドーレ札幌 順位",
+      "trendOrigin": "今井春花",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -280,8 +280,8 @@
       "id": "trend-6",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "jcミスコン2026",
-      "opening": "今『jcミスコン2026』が検索で伸びてるみたい。これ知ってる？",
+      "title": "健康保険",
+      "opening": "今『健康保険』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -295,7 +295,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『jcミスコン2026』知ってる？",
+      "videoTitle": "今話題の『健康保険』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -320,7 +320,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "jcミスコン2026",
+      "trendOrigin": "健康保険",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -335,8 +335,8 @@
       "id": "trend-7",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "aus vs eng",
-      "opening": "今『aus vs eng』が検索で伸びてるみたい。これ知ってる？",
+      "title": "サーフィン",
+      "opening": "今『サーフィン』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -350,7 +350,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『aus vs eng』知ってる？",
+      "videoTitle": "今話題の『サーフィン』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -375,7 +375,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "aus vs eng",
+      "trendOrigin": "サーフィン",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -390,8 +390,8 @@
       "id": "trend-8",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "佐賀競馬",
-      "opening": "今『佐賀競馬』が検索で伸びてるみたい。これ知ってる？",
+      "title": "cdtvライブ!ライブ!",
+      "opening": "今『cdtvライブ!ライブ!』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -405,7 +405,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『佐賀競馬』知ってる？",
+      "videoTitle": "今話題の『cdtvライブ!ライブ!』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -430,7 +430,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "佐賀競馬",
+      "trendOrigin": "cdtvライブ!ライブ!",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
