@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T18:54:41.660376+00:00",
+  "updatedAt": "2026-11-29T00:35:15.577639+00:00",
   "topics": [
     {
       "id": "trend-1",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "psv 対 ゴーアヘッド",
-      "opening": "今『psv 対 ゴーアヘッド』が検索で伸びてるみたい。これ知ってる？",
+      "title": "anaホールディングス",
+      "opening": "今『anaホールディングス』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -20,7 +20,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『psv 対 ゴーアヘッド』知ってる？",
+      "videoTitle": "今話題の『anaホールディングス』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -45,7 +45,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "psv 対 ゴーアヘッド",
+      "trendOrigin": "anaホールディングス",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -60,8 +60,8 @@
       "id": "trend-2",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "山田 邦子",
-      "opening": "今『山田 邦子』が検索で伸びてるみたい。これ知ってる？",
+      "title": "ガジェット",
+      "opening": "今『ガジェット』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -75,7 +75,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『山田 邦子』知ってる？",
+      "videoTitle": "今話題の『ガジェット』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -100,7 +100,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "山田 邦子",
+      "trendOrigin": "ガジェット",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -115,8 +115,8 @@
       "id": "trend-3",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "klasemen manchester united f.c. vs brentford",
-      "opening": "今『klasemen manchester united f.c. vs brentford』が検索で伸びてるみたい。これ知ってる？",
+      "title": "中村奨成",
+      "opening": "今『中村奨成』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -130,7 +130,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『klasemen manchester united f.c. vs brentford』知ってる？",
+      "videoTitle": "今話題の『中村奨成』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -155,7 +155,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "klasemen manchester united f.c. vs brentford",
+      "trendOrigin": "中村奨成",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -170,8 +170,8 @@
       "id": "trend-4",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "シュトゥットガルト 対 フランクフルト",
-      "opening": "今『シュトゥットガルト 対 フランクフルト』が検索で伸びてるみたい。これ知ってる？",
+      "title": "三軒茶屋",
+      "opening": "今『三軒茶屋』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -185,7 +185,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『シュトゥットガルト 対 フランクフルト』知ってる？",
+      "videoTitle": "今話題の『三軒茶屋』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -210,7 +210,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "シュトゥットガルト 対 フランクフルト",
+      "trendOrigin": "三軒茶屋",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -225,8 +225,8 @@
       "id": "trend-5",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "アストンヴィラ",
-      "opening": "今『アストンヴィラ』が検索で伸びてるみたい。これ知ってる？",
+      "title": "los angeles earthquake",
+      "opening": "今『los angeles earthquake』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -240,7 +240,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『アストンヴィラ』知ってる？",
+      "videoTitle": "今話題の『los angeles earthquake』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -265,7 +265,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "アストンヴィラ",
+      "trendOrigin": "los angeles earthquake",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -280,8 +280,8 @@
       "id": "trend-6",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "森下翔太",
-      "opening": "今『森下翔太』が検索で伸びてるみたい。これ知ってる？",
+      "title": "実質金利",
+      "opening": "今『実質金利』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -295,7 +295,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『森下翔太』知ってる？",
+      "videoTitle": "今話題の『実質金利』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -320,7 +320,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "森下翔太",
+      "trendOrigin": "実質金利",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -335,8 +335,8 @@
       "id": "trend-7",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "エルチェ 対 アトレティコ",
-      "opening": "今『エルチェ 対 アトレティコ』が検索で伸びてるみたい。これ知ってる？",
+      "title": "増田明美",
+      "opening": "今『増田明美』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -350,7 +350,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『エルチェ 対 アトレティコ』知ってる？",
+      "videoTitle": "今話題の『増田明美』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -375,7 +375,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "エルチェ 対 アトレティコ",
+      "trendOrigin": "増田明美",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -390,8 +390,8 @@
       "id": "trend-8",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "ngoại hạng anh",
-      "opening": "今『ngoại hạng anh』が検索で伸びてるみたい。これ知ってる？",
+      "title": "タカラジェンヌ",
+      "opening": "今『タカラジェンヌ』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -405,7 +405,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『ngoại hạng anh』知ってる？",
+      "videoTitle": "今話題の『タカラジェンヌ』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -430,7 +430,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "ngoại hạng anh",
+      "trendOrigin": "タカラジェンヌ",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
