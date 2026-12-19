@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T20:14:53.079287+00:00",
+  "updatedAt": "2026-12-19T23:02:32.366882+00:00",
   "topics": [
     {
       "id": "trend-1",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "barcelona vs real sociedad",
-      "opening": "今『barcelona vs real sociedad』が検索で伸びてるみたい。これ知ってる？",
+      "title": "fc barcelona vs real sociedad standings",
+      "opening": "今『fc barcelona vs real sociedad standings』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -20,7 +20,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『barcelona vs real sociedad』知ってる？",
+      "videoTitle": "今話題の『fc barcelona vs real sociedad standings』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -45,7 +45,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "barcelona vs real sociedad",
+      "trendOrigin": "fc barcelona vs real sociedad standings",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -60,8 +60,8 @@
       "id": "trend-2",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "リーズ・ユナイテッドfc 対 フラムfc",
-      "opening": "今『リーズ・ユナイテッドfc 対 フラムfc』が検索で伸びてるみたい。これ知ってる？",
+      "title": "稲葉浩志",
+      "opening": "今『稲葉浩志』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -75,7 +75,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『リーズ・ユナイテッドfc 対 フラムfc』知ってる？",
+      "videoTitle": "今話題の『稲葉浩志』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -100,7 +100,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "リーズ・ユナイテッドfc 対 フラムfc",
+      "trendOrigin": "稲葉浩志",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -115,8 +115,8 @@
       "id": "trend-3",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "バルセロナ 対 ソシエダ",
-      "opening": "今『バルセロナ 対 ソシエダ』が検索で伸びてるみたい。これ知ってる？",
+      "title": "山陽女子ロードレース",
+      "opening": "今『山陽女子ロードレース』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -130,7 +130,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『バルセロナ 対 ソシエダ』知ってる？",
+      "videoTitle": "今話題の『山陽女子ロードレース』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -155,7 +155,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "バルセロナ 対 ソシエダ",
+      "trendOrigin": "山陽女子ロードレース",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -170,8 +170,8 @@
       "id": "trend-4",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "rbライプツィヒ 対 ドルトムント",
-      "opening": "今『rbライプツィヒ 対 ドルトムント』が検索で伸びてるみたい。これ知ってる？",
+      "title": "claude",
+      "opening": "今『claude』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -185,7 +185,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『rbライプツィヒ 対 ドルトムント』知ってる？",
+      "videoTitle": "今話題の『claude』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -210,7 +210,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "rbライプツィヒ 対 ドルトムント",
+      "trendOrigin": "claude",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -225,8 +225,8 @@
       "id": "trend-5",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "チャンピオンシップ",
-      "opening": "今『チャンピオンシップ』が検索で伸びてるみたい。これ知ってる？",
+      "title": "メシアガレイド",
+      "opening": "今『メシアガレイド』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -240,7 +240,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『チャンピオンシップ』知ってる？",
+      "videoTitle": "今話題の『メシアガレイド』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -265,7 +265,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "チャンピオンシップ",
+      "trendOrigin": "メシアガレイド",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -280,8 +280,8 @@
       "id": "trend-6",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "アーリング・ブラウト・ハーランド",
-      "opening": "今『アーリング・ブラウト・ハーランド』が検索で伸びてるみたい。これ知ってる？",
+      "title": "神奈川 天気",
+      "opening": "今『神奈川 天気』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -295,7 +295,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『アーリング・ブラウト・ハーランド』知ってる？",
+      "videoTitle": "今話題の『神奈川 天気』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -320,7 +320,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "アーリング・ブラウト・ハーランド",
+      "trendOrigin": "神奈川 天気",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -335,8 +335,8 @@
       "id": "trend-7",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "藤田ニコル",
-      "opening": "今『藤田ニコル』が検索で伸びてるみたい。これ知ってる？",
+      "title": "山﨑福也",
+      "opening": "今『山﨑福也』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -350,7 +350,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『藤田ニコル』知ってる？",
+      "videoTitle": "今話題の『山﨑福也』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -375,7 +375,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "藤田ニコル",
+      "trendOrigin": "山﨑福也",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
@@ -390,8 +390,8 @@
       "id": "trend-8",
       "source": "Google Trends",
       "genre": "トレンド",
-      "title": "fod",
-      "opening": "今『fod』が検索で伸びてるみたい。これ知ってる？",
+      "title": "小池百合子",
+      "opening": "今『小池百合子』が検索で伸びてるみたい。これ知ってる？",
       "expansions": [
         "なんで今話題なんだろう？",
         "最近ネットで知ったものある？",
@@ -405,7 +405,7 @@
       ],
       "shortReason": "今話題になっているため、冒頭のフックとして使いやすい。",
       "splitPoint": "知っている人と知らない人で反応が分かれやすい。",
-      "videoTitle": "今話題の『fod』知ってる？",
+      "videoTitle": "今話題の『小池百合子』知ってる？",
       "scores": {
         "first": 4,
         "short": 3,
@@ -430,7 +430,7 @@
         "趣味",
         "ネット"
       ],
-      "trendOrigin": "fod",
+      "trendOrigin": "小池百合子",
       "shortReason": "流行への向き合い方という普遍的な価値観へ変換している。",
       "splitPoint": "流行に乗る派 / マイペース派。",
       "videoTitle": "流行ってると気になっちゃう？",
